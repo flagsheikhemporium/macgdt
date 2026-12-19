@@ -1,0 +1,2 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+FAILED - TRACEBACK EXCEPTION. Lỗi code Python hoặc thiếu Indicator hiếm.

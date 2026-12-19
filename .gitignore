@@ -1,0 +1,43 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Agent skills
+/.agent
+
+# Freqtrade Data & Logs
+/user_data/data/*
+/user_data/logs/*
+/user_data/backtest_results/*
+/user_data/backtest_logs/*
+/user_data/*.sqlite
+/user_data/*.sqlite-shm
+/user_data/*.sqlite-wal
+/user_data/hyperopt_results/
+*.pkl
+
+# Dashboard SQLite Database (Aggregated)
+/user_data/dashboard.sqlite
+dashboard.sqlite
+
+# API Keys & Configuration Secrets
+.env
+config.json
+/user_data/config.json
+**/config.json
+
+# Next.js / Node
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
